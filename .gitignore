@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Models & cache
+models/
+*.bin
+*.safetensors
+*.pth
+*.onnx
+
+# Database
+memory_data/
+*.db
+*.sqlite
+
+# Godot
+.godot/
+*.import
